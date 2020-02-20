@@ -9,3 +9,5 @@ Description:
 * You can enable brick melting at campfire with a config option. (default: disabled)
 
 ![Crafting Recipe](https://raw.githubusercontent.com/cech12/BrickFurnace/master/material/crafting.png)
+
+It has a better game performance (less lags), because it uses the mechanisms of [FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) mod.
