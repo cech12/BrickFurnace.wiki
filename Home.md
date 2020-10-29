@@ -40,9 +40,6 @@ This factor influences only the recipe types `"minecraft:smelting"`, `"minecraft
 
 Has only an effect if `vanillaRecipesEnabled` is enabled.
 
-### clayToBrickAtCampfireEnabled
-You can enable brick smelting at campfire with the config option `clayToBrickAtCampfireEnabled`. (**default: disabled**)
-
 ## Datapack Recipes
 
 Since 1.5.0 it is possible to add special recipes for the 3 brick furnaces with data packs.
