@@ -9,20 +9,22 @@ The mod adds three furnaces:
 * [Brick Smoker](Brick-Smoker)
 
 ## Features
-All furnaces have a better game performance (less lags), because they use the mechanisms of [FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) mod.
+* All furnaces have a better game performance (less lags), because they use the mechanisms of [FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) mod.
+* Vanilla recipes can be disabled or blacklisted for brick furnaces.
+* Additional recipes only for the brick furnaces can be added with data packs.
 
 ## Config
 
 ### vanillaRecipesEnabled (since 1.5.0)
-You can enable/disable the usage of the recipe types `"minecraft:smelting"`, `"minecraft:blasting"`, `"minecraft:smoking"` inside of corresponding brick furnaces with the config option `vanillaRecipesEnabled `. (**default: enabled**)
+You can enable/disable the usage of the recipe types `"minecraft:smelting"`, `"minecraft:blasting"`, `"minecraft:smoking"` inside of corresponding brick furnaces with the config option `vanillaRecipesEnabled`. (**default: enabled**)
 
 ### recipeBlacklist (since 1.5.0)
 This config value is a comma seperated list of recipe ids which should not be used by the brick furnaces.
 
 Examples:
 * `""` - no recipe is blacklisted (**default value**)
-* "baked_potato" - only Baked Potato recipe (of Furnace) is disabled inside of brick furnaces.
-* "baked_potato,baked_potato_from_smoking,othermod:other_baked_food" - Baked Potato recipes of Furnace and Smoker are disabled inside of brick furnaces as well as the `other_baked_food` recipe of the `othermod` mod.
+* `"baked_potato"` - only Baked Potato recipe (of Furnace) is disabled inside of brick furnaces.
+* `"baked_potato,baked_potato_from_smoking,othermod:other_baked_food"` - Baked Potato recipes of Furnace and Smoker are disabled inside of brick furnaces as well as the `other_baked_food` recipe of the `othermod` mod.
 
 Has only an effect if `vanillaRecipesEnabled` is enabled.
 
@@ -40,3 +42,49 @@ Has only an effect if `vanillaRecipesEnabled` is enabled.
 
 ### clayToBrickAtCampfireEnabled
 You can enable brick smelting at campfire with the config option `clayToBrickAtCampfireEnabled`. (**default: disabled**)
+
+## Datapack Recipes
+
+Since 1.5.0 it is possible to add special recipes for the 3 brick furnaces with data packs.
+All recipes have the same structure as the corresponding vanilla recipe types.
+
+The only difference is the `type` value. 
+
+**Smelting Example**: (`"type": "brickfurnace:smelting"`)
+```
+{
+  "type": "brickfurnace:smelting",
+  "ingredient": {
+    "item": "minecraft:iron_ore"
+  },
+  "result": "minecraft:iron_nugget",
+  "experience": 0.3,
+  "cookingtime": 200
+}
+```
+
+**Blasting Example**: (`"type": "brickfurnace:blasting"`)
+```
+{
+  "type": "brickfurnace:blasting",
+  "ingredient": {
+    "item": "minecraft:iron_ore"
+  },
+  "result": "minecraft:iron_nugget",
+  "experience": 0.3,
+  "cookingtime": 100
+}
+```
+
+**Smoking Example**: (`"type": "brickfurnace:smoking"`)
+```
+{
+  "type": "brickfurnace:smoking",
+  "ingredient": {
+    "item": "minecraft:wheat"
+  },
+  "result": "minecraft:bread",
+  "experience": 0.3,
+  "cookingtime": 100
+}
+```
