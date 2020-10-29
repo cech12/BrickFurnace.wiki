@@ -8,10 +8,35 @@ The mod adds three furnaces:
 * [Brick Blast Furnace](Brick-Blast-Furnace)
 * [Brick Smoker](Brick-Smoker)
 
-## Options
-You can enable brick melting at campfire with a config option. (default: disabled)
-
-You can set a cook time factor with a config option. (default: 1.0 - same time as the corresponding vanilla furnaces)
-
 ## Features
 All furnaces have a better game performance (less lags), because they use the mechanisms of [FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) mod.
+
+## Config
+
+### vanillaRecipesEnabled (since 1.5.0)
+You can enable/disable the usage of the recipe types `"minecraft:smelting"`, `"minecraft:blasting"`, `"minecraft:smoking"` inside of corresponding brick furnaces with the config option `vanillaRecipesEnabled `. (**default: enabled**)
+
+### recipeBlacklist (since 1.5.0)
+This config value is a comma seperated list of recipe ids which should not be used by the brick furnaces.
+
+Examples:
+* `""` - no recipe is blacklisted (**default value**)
+* "baked_potato" - only Baked Potato recipe (of Furnace) is disabled inside of brick furnaces.
+* "baked_potato,baked_potato_from_smoking,othermod:other_baked_food" - Baked Potato recipes of Furnace and Smoker are disabled inside of brick furnaces as well as the `other_baked_food` recipe of the `othermod` mod.
+
+Has only an effect if `vanillaRecipesEnabled` is enabled.
+
+### cookTimeFactor
+You can set a cook time factor with the config option `cookTimeFactor`.
+
+Examples:
+* 1.0 - same time as the corresponding vanilla furnaces (**default value**)
+* 0.5 - half the time
+* 2.0 - twice the time
+
+This factor influences only the recipe types `"minecraft:smelting"`, `"minecraft:blasting"`, `"minecraft:smoking"` inside of the correspnding brick furnace variant.
+
+Has only an effect if `vanillaRecipesEnabled` is enabled.
+
+### clayToBrickAtCampfireEnabled
+You can enable brick smelting at campfire with the config option `clayToBrickAtCampfireEnabled`. (**default: disabled**)
