@@ -36,7 +36,7 @@ Examples:
 * 0.5 - half the time
 * 2.0 - twice the time
 
-This factor influences only the recipe types `"minecraft:smelting"`, `"minecraft:blasting"`, `"minecraft:smoking"` inside of the correspnding brick furnace variant.
+This factor influences only the recipe types `"minecraft:smelting"`, `"minecraft:blasting"`, `"minecraft:smoking"` inside of the corresponding brick furnace variant.
 
 Has only an effect if `vanillaRecipesEnabled` is enabled.
 
