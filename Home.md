@@ -46,17 +46,32 @@ You can add special recipes for the brick furnaces with the CraftTweaker mod.
 
 The following example adds a recipe to the **Brick Furnace** that "smelts" a stick to a diamond.
 ```
-<recipetype:brickfurnace:smelting>.addJSONRecipe("test", {ingredient:{item:<item:minecraft:stick>.registryName},result:<item:minecraft:diamond>.registryName,experience:0.35 as float, cookingtime:100});
+<recipetype:brickfurnace:smelting>.addJSONRecipe("test", {
+  ingredient:{item:<item:minecraft:stick>.registryName},
+  result:<item:minecraft:diamond>.registryName,
+  experience:0.3 as float,
+  cookingtime:200
+});
 ```
 
 The following example adds a recipe to the **Blast Brick Furnace** that "smelts" a stick to a diamond.
 ```
-<recipetype:brickfurnace:blasting>.addJSONRecipe("test", {ingredient:{item:<item:minecraft:stick>.registryName},result:<item:minecraft:diamond>.registryName,experience:0.35 as float, cookingtime:100});
+<recipetype:brickfurnace:blasting>.addJSONRecipe("test", {
+  ingredient:{item:<item:minecraft:stick>.registryName},
+  result:<item:minecraft:diamond>.registryName,
+  experience:0.3 as float,
+  cookingtime:100
+});
 ```
 
 The following example adds a recipe to the **Brick Smoker** that "cooks" a stick to a diamond.
 ```
-<recipetype:brickfurnace:smoking>.addJSONRecipe("test", {ingredient:{item:<item:minecraft:stick>.registryName},result:<item:minecraft:diamond>.registryName,experience:0.35 as float, cookingtime:100});
+<recipetype:brickfurnace:smoking>.addJSONRecipe("test", {
+  ingredient:{item:<item:minecraft:stick>.registryName},
+  result:<item:minecraft:diamond>.registryName,
+  experience:0.3 as float, 
+  cookingtime:100
+});
 ```
 
 ## Datapack Recipes
