@@ -40,7 +40,7 @@ This factor influences only the recipe types `"minecraft:smelting"`, `"minecraft
 
 Has only an effect if `vanillaRecipesEnabled` is enabled.
 
-## Craftweaker Recipes
+## CraftTweaker Recipes
 
 You can add special recipes for the brick furnaces with the CraftTweaker mod.
 
