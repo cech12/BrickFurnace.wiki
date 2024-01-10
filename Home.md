@@ -44,6 +44,40 @@ Has only an effect if `vanillaRecipesEnabled` is enabled.
 
 You can add special recipes for the brick furnaces with the CraftTweaker mod.
 
+### since CraftTweaker for Minecraft 1.17
+
+The following example adds a recipe to the **Brick Furnace** that "smelts" a stick to a diamond.
+```
+<recipetype:brickfurnace:smelting>.addJsonRecipe("test", {
+  ingredient:{item:<item:minecraft:stick>.registryName},
+  result:<item:minecraft:diamond>.registryName,
+  experience:0.3 as float,
+  cookingtime:200
+});
+```
+
+The following example adds a recipe to the **Blast Brick Furnace** that "smelts" a stick to a diamond.
+```
+<recipetype:brickfurnace:blasting>.addJsonRecipe("test", {
+  ingredient:{item:<item:minecraft:stick>.registryName},
+  result:<item:minecraft:diamond>.registryName,
+  experience:0.3 as float,
+  cookingtime:100
+});
+```
+
+The following example adds a recipe to the **Brick Smoker** that "cooks" a stick to a diamond.
+```
+<recipetype:brickfurnace:smoking>.addJsonRecipe("test", {
+  ingredient:{item:<item:minecraft:stick>.registryName},
+  result:<item:minecraft:diamond>.registryName,
+  experience:0.3 as float, 
+  cookingtime:100
+});
+```
+
+### before CraftTweaker for Minecraft 1.16
+
 The following example adds a recipe to the **Brick Furnace** that "smelts" a stick to a diamond.
 ```
 <recipetype:brickfurnace:smelting>.addJSONRecipe("test", {
