@@ -18,11 +18,14 @@ The mod adds three furnaces:
 ### vanillaRecipesEnabled (since 1.5.0)
 You can enable/disable the usage of the recipe types `"minecraft:smelting"`, `"minecraft:blasting"`, `"minecraft:smoking"` inside of corresponding brick furnaces with the config option `vanillaRecipesEnabled`. (**default: enabled**)
 
-### recipeBlacklist (since 1.5.0)
+### recipeBlockedList (since 1.5.0)
+
+_before 3.0.0.0 it was called recipeBlacklist_
+
 This config value is a comma seperated list of recipe ids which should not be used by the brick furnaces.
 
 Examples:
-* `""` - no recipe is blacklisted (**default value**)
+* `""` - no recipe is blocked (**default value**)
 * `"baked_potato"` - only Baked Potato recipe (of Furnace) is disabled inside of brick furnaces.
 * `"baked_potato,baked_potato_from_smoking,othermod:other_baked_food"` - Baked Potato recipes of Furnace and Smoker are disabled inside of brick furnaces as well as the `other_baked_food` recipe of the `othermod` mod.
 
