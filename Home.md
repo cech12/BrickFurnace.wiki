@@ -125,6 +125,55 @@ All recipes have the same structure as the corresponding vanilla recipe types.
 
 The only difference is the `type` value. 
 
+### Since 1.20.6
+
+**Smelting Example**: (`"type": "brickfurnace:smelting"`)
+```
+{
+  "type": "brickfurnace:smelting",
+  "ingredient": {
+    "item": "minecraft:iron_ore"
+  },
+  "result": { 
+    "id": "minecraft:iron_nugget"
+  },
+  "experience": 0.3,
+  "cookingtime": 200
+}
+```
+
+**Blasting Example**: (`"type": "brickfurnace:blasting"`)
+```
+{
+  "type": "brickfurnace:blasting",
+  "ingredient": {
+    "item": "minecraft:iron_ore"
+  },
+  "result": { 
+    "id": "minecraft:iron_nugget"
+  },
+  "experience": 0.3,
+  "cookingtime": 100
+}
+```
+
+**Smoking Example**: (`"type": "brickfurnace:smoking"`)
+```
+{
+  "type": "brickfurnace:smoking",
+  "ingredient": {
+    "item": "minecraft:wheat"
+  },
+  "result": { 
+    "id": "minecraft:bread"
+  },
+  "experience": 0.3,
+  "cookingtime": 100
+}
+```
+
+### Before 1.20.6
+
 **Smelting Example**: (`"type": "brickfurnace:smelting"`)
 ```
 {
