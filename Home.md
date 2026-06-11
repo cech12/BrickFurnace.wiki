@@ -51,6 +51,9 @@ This factor influences only the recipe types `"minecraft:smelting"`, `"minecraft
 Has only an effect if `vanillaRecipesEnabled` is enabled.
 
 ### burnTimeFactor
+
+(since 1.21.1-4.2.1.0)
+
 You can set a burn time factor (fuel efficiency) with the config option `burnTimeFactor`.
 
 Examples:
