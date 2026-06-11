@@ -50,6 +50,60 @@ This factor influences only the recipe types `"minecraft:smelting"`, `"minecraft
 
 Has only an effect if `vanillaRecipesEnabled` is enabled.
 
+### burnTimeFactor
+You can set a burn time factor (fuel efficiency) with the config option `burnTimeFactor`.
+
+Examples:
+* 1.0 - same time as the corresponding vanilla furnaces (**default value**)
+* 0.5 - half the time [less efficient]
+* 2.0 - twice the time [more efficient]
+
+This factor influences the burn time of all burnable items that are put into the Brick Funrace variants.
+
+### cookTimeFactor & burnTimeFactor examples
+
+Vanilla furnaces (for comparison)
+| furnace | cook time | Log burn time | number of items |
+|---|---|---|---|
+| Furnace | 200 | 300 | 1.5 |
+| Smoker | 100 | 150 | 1.5 |
+| Blast Furnace | 100 | 150 | 1.5 |
+
+cookTimeFactor 1, burnTimeFactor 1 [default]
+| furnace | cook time | Log burn time | number of items |
+|---|---|---|---|
+| Brick Furnace | 200 | 300 | 1.5 |
+| Brick Smoker | 100 | 150 | 1.5 |
+| Brick Blast Furnace | 100 | 150 | 1.5 |
+
+cookTimeFactor 0.5, burnTimeFactor 1
+| furnace | cook time | Log burn time | number of items |
+|---|---|---|---|
+| Brick Furnace | 100 | 150 | 1.5 |
+| Brick Smoker | 50 | 75 | 1.5 |
+| Brick Blast Furnace | 50 | 75 | 1.5 |
+
+cookTimeFactor 1, burnTimeFactor 2
+| furnace | cook time | Log burn time | number of items |
+|---|---|---|---|
+| Brick Furnace | 200 | 600 | 3 |
+| Brick Smoker | 100 | 300 | 3 |
+| Brick Blast Furnace | 100 | 300 | 3 |
+
+cookTimeFactor 0.5, burnTimeFactor 2
+| furnace | cook time | Log burn time | number of items |
+|---|---|---|---|
+| Brick Furnace | 100 | 300 | 3 |
+| Brick Smoker | 50 | 15 | 3 |
+| Brick Blast Furnace | 50 | 15 | 3 |
+
+cookTimeFactor 0.75, burnTimeFactor 1.5
+| furnace | cook time | Log burn time | number of items |
+|---|---|---|---|
+| Brick Furnace | 150 | 337.5 | 2.25 |
+| Brick Smoker | 75 | 168.75 | 2.25 |
+| Brick Blast Furnace | 75 | 168.75 | 2.25 |
+
 ## CraftTweaker Recipes
 
 You can add special recipes for the brick furnaces with the CraftTweaker mod.
